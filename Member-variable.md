@@ -3,6 +3,7 @@ Is a variable that is unique to each instance of the class. Is a variable that i
 
 
 Example:
+integer "val" is a member variable
 
 ```c++
 
