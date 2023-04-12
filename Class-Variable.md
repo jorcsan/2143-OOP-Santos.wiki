@@ -3,7 +3,9 @@ A class variable defines a specific attribute or part of the class. It may also 
 
 #### Example:
 
-```
+You can see the variables in this class such as size and fileName.
+
+```C++
 
 class MyVector {
 private:
