@@ -1,4 +1,5 @@
-
+composition is when a class has objects of another class as a data member. It is often compared and contrasted with inheritance.
+It can be described as a "Has-a" relationship between objects.
 
 
 Example:
