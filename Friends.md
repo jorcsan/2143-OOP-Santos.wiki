@@ -7,7 +7,7 @@ Has the same authority as a public function.
 Example: 
    In the code below kid is made a friend and can now get access to alcohol.
 
-```c++
+``'c++
 
 #include <iostream>
 
