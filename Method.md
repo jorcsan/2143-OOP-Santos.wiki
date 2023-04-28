@@ -4,6 +4,10 @@ There are two ways to define functions that belongs to a class:
 * Inside class definition
 * Outside class definition
 
+
+Example:
+
+
 ```c++
 
 class MyClass {        // The class
